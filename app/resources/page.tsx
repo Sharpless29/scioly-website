@@ -22,6 +22,10 @@ export default function resources(){
                 </div>
 
             ))}
+
+            <a href="https://drive.google.com/drive/folders/1EEJYUWYztgbCLGM-faBAuvQ3CR3PVdfA" target="_blank">
+               <button>View Notes for Astronomy</button>
+            </a>
         </main>
     )
 }

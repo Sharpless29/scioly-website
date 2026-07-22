@@ -34,3 +34,20 @@ p{
   color: rgb(17, 189, 40);
   font-size: 16px;
 }
+
+button{
+  /* Layout & Spacing (px-4 py-2) */
+  padding: 8px 16px;
+
+  background-color: #f3f4f6;
+  color: #1f2937;
+
+  border: 2px solid #9ca3af;
+  border-radius: 8px;
+
+  font-weight: 500;
+
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  transition: all 0.15s ease-in-out;
+  cursor: pointer;
+}
