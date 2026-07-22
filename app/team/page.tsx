@@ -28,12 +28,15 @@ export default function Team() {
         ))}
       </ul>
 
-      <Image
-        src="/images/Healthy18.jpg"
-        alt="meme"
-        width={800}
-        height={500}
-      />
+      <button command="show-modal" commandFor="team-dialog"
+      className="border-2 border-gray-400 bg-gray-100 hover:bg-gray-200 text-gray-800 font-medium px-4 py-2 rounded-lg shadow-sm transition-all">
+        More information
+      </button>
+
+      <dialog id="team-dialog">
+        <p>We can show everyone's favorite event, favorite scioly-memory here!</p>
+        <button commandFor="team-dialog" command="close">Close</button>
+      </dialog>
     </main>
   );
 }

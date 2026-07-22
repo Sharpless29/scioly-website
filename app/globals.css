@@ -1,21 +1,21 @@
 @import "tailwindcss";
 
 :root {
-  --background: #1f0202;
-  --foreground: #171717;
+  --background: #fdfdfd;
+  --foreground: #e217c7;
 }
 
-@theme inline {
+/* @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
+} */
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #efe3e3;
-    --foreground: #ededed;
+    --background: #3be01a;
+    --foreground: #058ca4;
   }
 }
 
@@ -31,6 +31,6 @@ h1{
 }
 
 p{
-  color: blue;
+  color: rgb(17, 189, 40);
   font-size: 16px;
 }
